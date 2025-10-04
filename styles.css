@@ -1,0 +1,111 @@
+/* General Page Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f9ff;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Profile Card Styling (Box Model) */
+.profile-card {
+  background: #fff;
+  width: 400px;
+  padding: 20px;
+  margin: 20px;
+  border: 2px solid #4a90e2;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #4a90e2;
+}
+
+.tagline {
+  font-style: italic;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Info Boxes */
+.info-box {
+  text-align: left;
+  margin: 20px 0;
+  padding: 15px;
+  border: 1px solid #ccc;
+  background: #f9faff;
+  border-radius: 8px;
+}
+
+.info-box h3 {
+  color: #4a90e2;
+  margin-top: 0;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+th {
+  background: #4a90e2;
+  color: white;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+/* Button Styling */
+.contact-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  background: #357abd;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
